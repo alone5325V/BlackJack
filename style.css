@@ -1,0 +1,27 @@
+h1{
+    color: goldenrod;
+}
+
+body{
+    text-align: center;
+    font-size: 50px;
+    color: white;
+
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+    background-color: rgb(14, 126, 14);
+    background-image: url('https://www.transparenttextures.com/patterns/carbon-fibre.png');
+    background-blend-mode: overlay;
+}
+
+#message-el{
+    font-style: italic;
+}
+
+button{
+    background-color: goldenrod;
+    font-size: 50px;
+    border-radius: 15px;
+    color: rgb(14, 126, 14);
+    margin-bottom: 10px;
+}
